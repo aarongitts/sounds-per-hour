@@ -25,3 +25,13 @@
   object-fit: cover;
   box-shadow: 18px 18px 0 rgba(255,255,255,.07);
 }
+img.brand-logo {
+  display: block !important;
+  width: 48px !important;
+  height: 48px !important;
+  max-width: 48px !important;
+  max-height: 48px !important;
+  object-fit: contain !important;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
